@@ -13,7 +13,9 @@
     "typecheck": "tsc --noEmit",
     "test:e2e": "node tests/e2e-features.js && node tests/e2e-crm.js",
     "start:prod": "sh scripts/start-prod.sh",
-    "test:unit": "node --import tsx --test tests/unit/*.test.ts"
+    "test:unit": "node --import tsx --test tests/unit/*.test.ts",
+    "postinstall": "prisma generate",
+    "vercel-build": "sh scripts/vercel-build.sh"
   },
   "dependencies": {
     "@prisma/client": "^6.19.3",
